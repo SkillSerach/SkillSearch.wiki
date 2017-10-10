@@ -7,6 +7,7 @@ This web application maintains a database of students with their skillset inform
 
 # Modules:
 ## User Registration:
+User Registration involves registration of new user in the system. This required details like Name, Username, Chosen Password, Email id, University and Department. Only after registration user can create/edit profile, add skills and use other features.
 
 ## User Account:
 
