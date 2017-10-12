@@ -12,6 +12,7 @@ User Registration involves registration of new user in the system. This required
 ## User Account:
 
 ## Adding Skills:
+A user will be able to update his profile info by adding his skills.
 
 ## Searching people:
 Any student or faculty member can select the university of their desire, choose the department if need be and then start choosing the skills they are interested in to get a list of people available. 
