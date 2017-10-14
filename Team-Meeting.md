@@ -2,22 +2,22 @@
 
 ## Release Plan Meeting, September 29
 ### Take_aways:
- -Discussed overall system architecture.
- -How many iterations needed. 
- -Which platform for Front-end design, backend support.
+* Discussed overall system architecture.
+* How many iterations needed.
+* Which platform for Front-end design, backend support.
 
 ## Iteration 1 Meeting #1, October 5(3PM-6PM)
 ### Take_aways:
- -Which user stories
- -write use-cases
- -assignment of tasks
- -schedule of events
- -Milestone 2 document
+*  Which user stories
+*  write use-cases
+*  assignment of tasks
+*  schedule of events
+*  Milestone 2 document
 
 ## Iteration 1 Meeting #2, October 13(2PM to 5PM)
 ### Take_aways:
- -Integration driven discussion
- -difficulties faced in integration
- -unit test library options
- -test cases for GUI.
- -Milestone 3 document. 
+*  Integration driven discussion
+*  difficulties faced in integration
+*  unit test library options
+*  test cases for GUI.
+*  Milestone 3 document. 
