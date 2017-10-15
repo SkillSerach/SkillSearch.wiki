@@ -1,1 +1,1 @@
-![](https://github.com/SkillSerach/SkillSearch/commits/master/Sprint%20Backlogs/sprint%20backlog.png)
+![Sprint](https://raw.githubusercontent.com/SkillSerach/SkillSearch/e6554201898a337baf5738d3a31d3023cc3edcb1/Sprint%20Backlogs/sprint%20backlog.png)
