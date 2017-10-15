@@ -1,1 +1,1 @@
-![sprint_backlog_Oct11](https://raw.githubusercontent.com/SkillSerach/SkillSearch/master/Sprint%20Backlogs/sp2.PNG)
+![sprint_backlog_Oct11](https://github.com/SkillSerach/SkillSearch/blob/master/Sprint%20Backlogs/sprint_backlog_oct14.png)
