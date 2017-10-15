@@ -1,1 +1,1 @@
-![sprint_backlog_Oct11](https://github.com/SkillSerach/SkillSearch/blob/master/Sprint%20Backlogs/sprint_backlog_oct14.png)
+https://github.com/SkillSerach/SkillSearch/commits/master/Sprint%20Backlogs/sprint%20backlog.png
