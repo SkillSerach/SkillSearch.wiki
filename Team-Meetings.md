@@ -21,3 +21,16 @@
 *  unit test library options
 *  test cases for GUI.
 *  Milestone 3 document. 
+
+
+## Iteration 2 Meeting #1, October 18(3.30PM to 5.30PM)
+### Take_aways:
+*  (Yet to be posted)
+
+
+
+
+
+
+
+
