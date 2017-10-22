@@ -25,8 +25,9 @@
 
 ## Iteration 2 Meeting #1, October 18(3.30PM to 5.30PM)
 ### Take_aways:
-*  (Yet to be posted)
-
+*  The tasks for iteration 2 are listed out and their priorities were discussed
+*  The tasks include
+**  Improving overall navigation of the web app.  
 
 
 
