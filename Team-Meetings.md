@@ -27,7 +27,9 @@
 ### Take_aways:
 *  The tasks for iteration 2 are listed out and their priorities were discussed
 *  The tasks include
-**  Improving overall navigation of the web app.  
+  *  Improving overall navigation of the web app.
+  *  Completing the web pages designed in iteration 1, adding more features to them. 
+  *  Start coding the User Chat module.  
 
 
 
