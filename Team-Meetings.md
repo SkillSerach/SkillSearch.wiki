@@ -22,7 +22,6 @@
 *  test cases for GUI.
 *  Milestone 3 document. 
 
-
 ## Iteration 2 Meeting #1, October 18(3.30PM to 5.30PM)
 ### Take_aways:
 *  The tasks for iteration 2 are listed out and their priorities were discussed
@@ -31,8 +30,12 @@
   *  Completing the web pages designed in iteration 1, adding more features to them. 
   *  Start coding the User Chat module.  
 
-
-
+## Iteration 2 Meeting #2, October 26(4.00PM to 5.30PM)
+### Take_aways:
+*  The submission format - makefile errors were discussed. Each member's system had different issues while running make.
+*  Alternative submission formats were discussed. 
+*  The tasks that need to be wrapped up for this iteration were recapped. 
+*  The status on chat app and its integration with the main app is reviewed.
 
 
 
