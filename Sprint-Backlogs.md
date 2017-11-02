@@ -1,1 +1,0 @@
-![sprintbacklogOct27](https://raw.githubusercontent.com/SkillSerach/SkillSearch/master/Sprint%20Backlogs/sprintj2.JPG)
