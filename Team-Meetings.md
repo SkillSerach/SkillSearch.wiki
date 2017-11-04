@@ -37,6 +37,7 @@
 *  The tasks that need to be wrapped up for this iteration were recapped. 
 *  The status on chat app and its integration with the main app is reviewed.
 
-
+## Iteration 3 Meeting #1, November 7(Yet to decide)
+### Take_aways:
 
 
