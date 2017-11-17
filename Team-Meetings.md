@@ -37,7 +37,17 @@
 *  The tasks that need to be wrapped up for this iteration were recapped. 
 *  The status on chat app and its integration with the main app is reviewed.
 
-## Iteration 3 Meeting #1, November 7(Yet to decide)
+## Iteration 3 Meeting #1, November 7(12:15 PM)
 ### Take_aways:
+*  Status of various modules
+*  Chat UI design discussion
+*  Evaluation module 'domain Judge' problems discussion.
+
+## Iteration 4 Meeting #1, November 16(12:15 PM)
+### Take_aways:
+*  Status of Chat and Test Suite modules.
+*  Navigation consolidation. 
+*  User HomePage UI modifications.
+*  Plans for aggregating Database Models.
 
 
