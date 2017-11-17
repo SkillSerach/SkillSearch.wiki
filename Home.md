@@ -21,5 +21,5 @@ Any student or faculty member can select the university of their desire, choose 
 ## Evaluating Skills:
 This module primarily gives test questions to the people who want their skills evaluated. The score is computed and updated in the user profile. 
 
-## Chat service:
-This module is basically for the users to chat with their interested candidates, send a message and so on. 
+## Instant Messaging:
+This module is basically for the users to chat with their interested candidates, send a message and so on. To enable chat, The user has to click the 'Turn On' chat button on his homepage. 
