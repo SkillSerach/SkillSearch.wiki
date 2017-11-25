@@ -42,6 +42,7 @@
 *  Status of various modules
 *  Chat UI design discussion
 *  Evaluation module 'domain Judge' problems discussion.
+*  Writing test cases
 
 ## Iteration 4 Meeting #1, November 16(12:15 PM)
 ### Take_aways:
