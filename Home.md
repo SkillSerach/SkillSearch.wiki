@@ -13,7 +13,7 @@ User Registration involves registration of the new user in the system. This requ
 A user home page is maintained for each profile, displaying their skillsets and previous achievements, projects. 
 
 ## Adding Skills:
-Users can update their profile information by adding the skills they are good at. They have the flexibility to add/delete any skill anytime. 
+Users can update their profile information by adding the skills they are good at. 
 
 ## Searching people:
 Any student or faculty member can select the university of their desire, choose the department if need be and then start choosing the skills they are interested in to get a list of people available. 
